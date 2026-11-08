@@ -4,6 +4,7 @@
   <img src="https://skillicons.dev/icons?i=wasm" height="40" alt="webassembly logo"  />
   <img src="https://skillicons.dev/icons?i=ts" height="40" alt="typescript logo"  />
   <img src="https://skillicons.dev/icons?i=rust" height="40" alt="rust logo"  />
+  <img src="https://skillicons.dev/icons?i=arduino" height="40" alt="arduino logo"  />
 </div>
 
 <div align="center">
