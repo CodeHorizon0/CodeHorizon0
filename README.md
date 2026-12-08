@@ -13,9 +13,9 @@
   <img src="https://skillicons.dev/icons?i=bun" height="40" alt="bun logo"  />
   
   ![Language using](https://github-readme-stats.shion.dev/api/top-langs/?username=CodeHorizon0&layout=donut&theme=gruvbox&hide_border=true&border_radius=16&include_all_commits=true&count_private=true)
+  
+  I am still learning...
 </div>
-
-I am still learning...
 
 ### My most useful projects:
 - [DownloadSort](https://github.com/CodeHorizon0/DownloadSort) - Download folder sorter program with cli & gui mode with egui.
