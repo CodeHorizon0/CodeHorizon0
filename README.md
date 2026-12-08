@@ -17,8 +17,7 @@
 
 I am still learning...
 
-My most useful projects:
-### High priority
+### My most useful projects:
 - [DownloadSort](https://github.com/CodeHorizon0/DownloadSort) - Download folder sorter program with cli & gui mode with egui.
 - [SelfConverter](https://github.com/CodeHorizon0/SelfConverter) - Audio & Video serverless converter, using client WASM FFMPEG.
 - [FFT_WASM](https://github.com/CodeHorizon0/FFT_WASM) - WASM lib for fast fft audio analyze.
