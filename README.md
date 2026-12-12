@@ -1,6 +1,6 @@
 <h1 align="center"> CodeHorizon0 </h1>
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=py,wasm,ts,arduino" height="40" alt="tech stack logos" />
+  <img src="https://skillicons.dev/icons?i=py,wasm,js,arduino" height="40" alt="tech stack logos" />
   <br/>
   <img src="https://skillicons.dev/icons?i=react,nextjs,tauri,bun" height="40" alt="framework logos" />
 
